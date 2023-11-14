@@ -1,0 +1,1 @@
+Welcome to the deskbox.github.io wiki! This project is a simple website created with the goal of allowing sing ups, messaging, information sharing and notifications. This a just a school project and at the end of the project, the website will be redacted.
